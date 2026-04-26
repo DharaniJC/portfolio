@@ -58,8 +58,8 @@ const Contact = () => {
           </div>
 
           <div className="social-links">
-            <a href="#" className="social-link"><FiGithub /></a>
-            <a href="#" className="social-link"><FiLinkedin /></a>
+            <a href="https://dharanijc.github.io/" className="social-link"><FiGithub /></a>
+            <a href="www.linkedin.com/in/j-c-dharani" className="social-link"><FiLinkedin /></a>
             <a href="#" className="social-link"><FiTwitter /></a>
           </div>
         </motion.div>
